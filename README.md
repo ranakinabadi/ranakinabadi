@@ -1,13 +1,14 @@
 # Rana Kinabadi
 
-Mathematics graduate · CS Master's student · Aspiring PhD researcher
+Mathematics graduate · CS Master's graduate 
 
 
 ---
 
 ## Research Interests
 
-
+- Agent safety & evaluation: monitoring LLM agents for prompt injection; testing how monitors fail on disguised attacks
+- Multi-agent RL: communication-aware cooperative agents (Dec-POMDP, MAPPO)
 - Generative Models for Medical Imaging (VAEs, Diffusion, Flow-based)
 - Multimodal Learning & Survival Analysis
 - Medical Image Segmentation & Topology-aware Methods
@@ -18,21 +19,25 @@ Mathematics graduate · CS Master's student · Aspiring PhD researcher
 
 ## Featured Projects
 
-###  Multimodal Cancer Prognosis(`multimodal-cancer-prognosis`)
-Deep learning framework integrating imaging and clinical data for cancer outcome prediction in NSCLC patients (TCIA dataset, n=200).  
-**Tech:** PyTorch · MONAI · Survival Analysis
+**[Monitoring LLM Agents for Prompt Injection](https://github.com/ranakinabadi/agent-monitor-pilot)**
+108-scenario tool-use testbed (60 dev / 48 held-out with disguised attacks) on Qwen2.5 and SmolLM2. Rule-based monitors caught all crude attacks but only 1 of 7 disguised ones; an action-only LLM judge caught all 7, at a 26–48% false-positive rate. Limitations documented.
+`PyTorch · HuggingFace · LLM-as-judge`
 
-###  Topology-aware Segmentation (`topo-segmentation`)
-Persistent homology applied to expose topological failure modes in Dice-trained segmentation models. A GNN trained on the resulting component graph achieves 94.3% node accuracy.  
-**Tech:** PyTorch · Persistent Homology · Graph Neural Networks
+**[RanaRL-OD: Bandwidth-Aware Cooperative Multi-Agent RL for Object Detection](https://github.com/novalis133/RanaRL-OD)**
+Neuromatch Impact Scholars project (Nov 2025 – Apr 2026). Dec-POMDP with 4 heterogeneous agents (MAPPO, frozen DINOv2, gated graph attention). Communication gave a 3.8× mAP gain (0.033 → 0.124 on COCO), saturating at ~83% bandwidth.
+`PyTorch · MARL · GNNs`
 
-###  Cell Morphology CVAE (`cell-morphology-cvae`)
-Probabilistic 32-dimensional latent space structured by biological context — enables conditional generation, latent interpolation, and quantified morphological variation.  
-**Tech:** PyTorch · Variational Inference · Conditional Generation
+**[Topology-aware Segmentation Failure Detection](https://github.com/ranakinabadi/topo-segmentation)**
+Persistent homology exposes failure modes that Dice misses; a GNN on the component graph reaches 94.3% node accuracy.
+`PyTorch · gudhi · GNNs`
 
-###  Capacitated Vehicle Routing Problem (CVRP)
-MILP formulation and optimization using Julia/JuMP and HiGHS.  
-**Tech:** Julia · JuMP · Operations Research
+**[Multimodal Cancer Prognosis](https://github.com/ranakinabadi/multimodal-cancer-prognosis)**
+Cross-modal attention fusion of 3D CT and clinical data for NSCLC survival (n=200, TCIA). C-index 0.747 vs 0.452 for image-only.
+`PyTorch · MONAI · Survival analysis`
+
+- [cell-morphology-cvae](https://github.com/ranakinabadi/cell-morphology-cvae): 32-d conditional latent space for cell morphology
+- [survival_vae](https://github.com/ranakinabadi/survival_vae): β-VAE with Weibull survival head
+- [julia-vrp-optimization](https://github.com/ranakinabadi/julia-vrp-optimization): MILP routing in Julia/JuMP
 
 ---
 
@@ -46,11 +51,8 @@ MILP formulation and optimization using Julia/JuMP and HiGHS.
 
 ---
 
-## Current Focus
 
-Pursuing research-track work in generative models for healthcare — specifically probabilistic synthesis, latent space structure, and uncertainty-aware predictions for medical imaging workflows.
-
-Open to PhD opportunities and research collaborations in AI for Medicine.
+Open to PhD opportunities and research collaborations.
 
 ---
 
