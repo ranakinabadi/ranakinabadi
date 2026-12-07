@@ -47,7 +47,6 @@ Cross-modal attention fusion of 3D CT and clinical data for NSCLC survival (n=20
 ![PyTorch](https://img.shields.io/badge/PyTorch-DeepLearning-red)
 ![Julia](https://img.shields.io/badge/Julia-Optimization-purple)
 ![MONAI](https://img.shields.io/badge/MONAI-MedicalImaging-teal)
-![Research](https://img.shields.io/badge/Focus-GenerativeModels%20for%20Healthcare-green)
 
 ---
 
