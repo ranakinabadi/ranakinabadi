@@ -2,11 +2,11 @@
 
 Mathematics graduate · CS Master's student · Aspiring PhD researcher
 
-Focused on **Generative Models for Healthcare** - developing probabilistic and deep generative systems that bring rigorous mathematical foundations to clinical problems.
 
 ---
 
 ## Research Interests
+
 
 - Generative Models for Medical Imaging (VAEs, Diffusion, Flow-based)
 - Multimodal Learning & Survival Analysis
