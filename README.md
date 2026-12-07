@@ -1,6 +1,6 @@
 # Rana Kinabadi
 
-Mathematics graduate · CS Master's graduate 
+**MSc Computer Science** · **BSc Mathematics**
 
 
 ---
